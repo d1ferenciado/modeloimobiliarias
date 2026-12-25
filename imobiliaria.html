@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vereda Imóveis</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--v:#046c4e;--t:#15201c;--c:#f2f4f3;--m:#5c6863}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 "Instrument Sans",system-ui,sans-serif;color:var(--t);background:#fff}
+h1,h2,blockquote{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.4rem,6vw,4.6rem);max-width:15ch}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:28px}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover;background:#b9c4bf}
+.w{max-width:1160px;margin:auto;padding:0 24px}
+section{padding:80px 0}
+header{position:absolute;inset:0 0 auto;color:#fff;z-index:2}
+header .w{display:flex;justify-content:space-between;padding-top:22px;font-weight:600}
+nav{display:flex;gap:24px;font-weight:500}
+.hero{min-height:92vh;display:flex;align-items:flex-end;padding:120px 0 48px;color:#fff;background:linear-gradient(#0006,#0001 40%,#0009),url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=2000&q=80") center/cover #4a5c54}
+.hero .w{width:100%}
+form{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:12px;background:#fff;color:var(--t);padding:16px;border-radius:14px;margin-top:28px}
+label{font-size:.8rem;color:var(--m)}
+select{display:block;width:100%;font:inherit;color:var(--t);border:0;border-bottom:1px solid #ccd3d0;background:#fff;padding:6px 0}
+.b{display:inline-block;background:var(--v);color:#fff;font:600 1rem "Instrument Sans",system-ui,sans-serif;border:0;border-radius:8px;padding:12px 22px;cursor:pointer;text-align:center}
+.b:hover{background:#03533c}
+:focus-visible{outline:3px solid #34d399;outline-offset:2px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:36px 24px}
+article{display:flex;flex-direction:column;gap:8px}
+article img{aspect-ratio:4/3;border-radius:12px}
+article strong{font-size:1.45rem}
+article p{color:var(--m)}
+article .b{margin-top:6px}
+.alt{background:var(--c)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.two img{aspect-ratio:4/5;max-height:540px;border-radius:12px}
+blockquote{font-size:1.35rem;margin-bottom:12px}
+footer{background:var(--t);color:#fff;padding:56px 0 100px}
+footer .g{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer a{display:block}
+.zap{position:fixed;right:18px;bottom:18px;box-shadow:0 6px 20px #0004;border-radius:40px;z-index:3}
+#vazio{display:none}
+@media(max-width:760px){form{grid-template-columns:1fr}.two{grid-template-columns:1fr}nav{display:none}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<header><div class="w"><span>Vereda Imóveis</span><nav><a href="#imoveis">Imóveis</a><a href="#sobre">Sobre nós</a><a href="#depoimentos">Depoimentos</a></nav></div></header>
+<div class="hero"><div class="w">
+<h1>A casa que você imaginou tem endereço.</h1>
+<form id="f">
+<label>Tipo<select id="tipo"><option value="">Todos</option><option>Casa</option><option>Apartamento</option></select></label>
+<label>Localização<select id="local"><option value="">Todos os bairros</option></select></label>
+<label>Faixa de preço<select id="preco"><option value="0-99999999">Qualquer valor</option><option value="0-600000">Até R$ 600 mil</option><option value="600000-1200000">R$ 600 mil a 1,2 milhão</option><option value="1200000-99999999">Acima de R$ 1,2 milhão</option></select></label>
+<button class="b">Buscar imóveis</button>
+</form>
+</div></div>
+
+<section id="imoveis"><div class="w">
+<h2>Imóveis em destaque</h2>
+<div class="g" id="lista"></div>
+<p id="vazio">Nenhum imóvel com esses filtros. Escolha outro bairro ou faixa de preço.</p>
+</div></section>
+
+<section class="alt" id="sobre"><div class="w two">
+<div><h2>15 anos abrindo portas em Uberlândia</h2>
+<p>Acompanhamos cada etapa, da primeira visita à entrega das chaves. Conferimos a documentação antes de anunciar, explicamos o financiamento sem rodeios e só indicamos o que faz sentido para o seu momento.</p><br>
+<a class="b" data-msg="Olá! Quero falar com um corretor.">Falar com um corretor</a></div>
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1000&q=80" alt="Sala ampla com iluminação natural">
+</div></section>
+
+<section id="depoimentos"><div class="w">
+<h2>Quem já encontrou o seu lugar</h2>
+<div class="g">
+<div><blockquote>“Visitamos três casas e fechamos na segunda. Tudo foi explicado com clareza.”</blockquote><p>Marina e Rafael, compradores</p></div>
+<div><blockquote>“Vendi meu apartamento sem dor de cabeça com a papelada.”</blockquote><p>Carlos Menezes, vendedor</p></div>
+<div><blockquote>“Entenderam meu orçamento e não me fizeram perder tempo.”</blockquote><p>Juliana Prado, primeiro imóvel</p></div>
+</div></div></section>
+
+<footer><div class="w g">
+<div><h2>Vereda Imóveis</h2><p>CRECI-MG 00.000-J</p></div>
+<div><a href="#imoveis">Imóveis em destaque</a><a href="#sobre">Sobre nós</a><a href="#depoimentos">Depoimentos</a></div>
+<div><p>Av. Exemplo, 1000, Centro<br>Uberlândia, MG<br>Seg. a sex., 9h às 18h</p><br><a class="b" data-msg="Olá! Vim pelo site.">Chamar no WhatsApp</a></div>
+</div></footer>
+<a class="b zap" data-msg="Olá! Vim pelo site.">WhatsApp</a>
+
+<script>
+const ZAP="5500000000000"; // troque pelo número da imobiliária (55 + DDD + número)
+// [foto, tipo, bairro, preço, quartos, banheiros, m²]
+const imoveis=[
+["1600585154340-be6161a56a0c","Casa","Jardim Karaíba",1850000,4,5,320],
+["1502672260266-1c1ef2d93688","Apartamento","Santa Mônica",420000,2,2,68],
+["1512917774080-9991f1c4c750","Casa","Morada da Colina",1450000,3,4,240],
+["1564013799919-ab600027ffc6","Casa","Santa Mônica",780000,3,2,160],
+["1600596542815-ffad4c1539a9","Casa","Jardim Karaíba",2300000,4,6,410],
+["1613490493576-7fde63acd811","Casa","Morada da Colina",1150000,3,3,210]];
+const $=id=>document.getElementById(id);
+const link=m=>`https://wa.me/${ZAP}?text=${encodeURIComponent(m)}`;
+[...new Set(imoveis.map(i=>i[2]))].forEach(b=>$("local").add(new Option(b)));
+function mostrar(){
+ const [min,max]=$("preco").value.split("-").map(Number);
+ const r=imoveis.filter(([,t,b,p])=>(!$("tipo").value||t===$("tipo").value)&&(!$("local").value||b===$("local").value)&&p>=min&&p<=max);
+ $("lista").innerHTML=r.map(([f,t,b,p,q,w,m])=>`<article><img src="https://images.unsplash.com/photo-${f}?w=800&q=80" alt="${t} em ${b}" loading="lazy"><strong>R$ ${p.toLocaleString("pt-BR")}</strong><p>${t} em ${b}<br>${q} quartos, ${w} banheiros, ${m} m²</p><a class="b" target="_blank" rel="noopener" href="${link(`Olá! Quero agendar uma visita: ${t} em ${b}, R$ ${p.toLocaleString("pt-BR")}.`)}">Agendar visita</a></article>`).join("");
+ $("vazio").style.display=r.length?"none":"block";
+}
+$("f").onsubmit=e=>{e.preventDefault();mostrar();$("imoveis").scrollIntoView()};
+document.querySelectorAll("[data-msg]").forEach(a=>{a.href=link(a.dataset.msg);a.target="_blank";a.rel="noopener"});
+mostrar();
+</script>
+</body>
+</html>
